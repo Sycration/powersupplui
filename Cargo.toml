@@ -1,0 +1,11 @@
+[package]
+name = "powersupplui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+embedded-graphics = "0.8.2"
+embedded-graphics-simulator = "0.8.0"
+heapless = "0.9.3"
+kolibri-embedded-gui = { path = "./kolibri" }
+rand = "0.10.2"
